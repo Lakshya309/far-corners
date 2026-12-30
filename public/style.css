@@ -36,6 +36,13 @@ h1{font-size:clamp(76px,min(27vw,15svh),196px);line-height:.76;letter-spacing:-.
 @keyframes settle{from{opacity:0;translate:0 26px}}
 .today{position:relative;z-index:12;padding:40px clamp(20px,6vw,84px) calc(26px + env(safe-area-inset-bottom,0px));background:linear-gradient(#06192000,#061920d9 62%);animation:settle .7s .7s var(--ease) both}
 .today p{font-weight:600;margin-bottom:10px;text-shadow:0 1px 8px #061920}
+.today #joinname{margin:0;font:italic 600 clamp(30px,8.6vw,38px)/1.1 Barlow,"Segoe UI",sans-serif;color:var(--sun)}
+#epithet{display:inline-block}#epithet.turn{animation:settle .45s var(--ease)}
+.today #joinline{margin:4px 0 14px;max-width:25em;font-size:16px;line-height:1.35}
+.inviting .enter{display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:400px}
+.inviting .enter button{width:100%;min-height:58px;padding:0 4px;font-size:clamp(17px,5.4vw,21px)}
+.today.inviting{padding-top:12px;padding-bottom:calc(22px + env(safe-area-inset-bottom,0px));background:var(--deep)}
+.inviting p{text-shadow:none}.inviting #todayline{margin:0;font-size:15px;color:var(--dim)}.inviting #learn{font-size:15px}
 .today .go{width:100%;max-width:400px;min-height:62px;font-size:29px}
 
 .how,.week,footer{padding:64px clamp(20px,6vw,84px) 0;max-width:1240px;margin:auto}
@@ -229,6 +236,7 @@ h3{font-size:30px;margin:32px 0 4px}
 
 @media(min-width:860px){
   .today{padding-bottom:52px;background:none}
+  .today.inviting{width:448px;margin:0 0 40px clamp(20px,6vw,84px);padding:14px 24px 24px;border-radius:6px}
   .how{display:grid;grid-template-columns:1.15fr 1fr;gap:56px;align-items:center;padding-top:96px}
   .steps{margin:0}
   .week{padding-top:96px}

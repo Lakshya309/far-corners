@@ -41,26 +41,31 @@ if (config) {
   const today = dayNow();
 
   /* ---------- the account box on the home page ---------- */
-  const tell = t => { $('who').textContent = t; };
+  const tell = t => { $('who').textContent = t; }, sorry = t => { tell(t); $('joinline').textContent = t; };
   function paint(u) {
     const on = named(u); $('signin').hidden = on; $('signout').hidden = $('erase').hidden = !on; $('erase').textContent = 'Delete my account'; $('erase').dataset.sure = '';
+    window.Game.join(!on && !keep.get('google')); // while a signed-in player is being recognised, no invitation flashes up
     tell(on ? `Signed in as ${u.email || u.displayName}. Your streak is saved.` : 'Sign in to keep your streak if you change phones. You never need to sign in to play.');
   }
   async function entered(user) {
     keep.set('google', '1'); paint(user); await user.getIdToken(true); await sync(); // a guest who just linked Google may still hold a guest token, which the rules refuse
     const list = saved.get(today); if (list.length === PICKS) await send(await load(), today, list.map(e => e.sci), deckOf((today - 1) % DECKS.length).score(list));
   }
-  $('signin').onclick = async () => {
+  async function signIn() {
     try {
       const { A, auth } = await load(), google = new A.GoogleAuthProvider(), guest = auth.currentUser; let user;
       try { user = (guest ? await A.linkWithPopup(guest, google) : await A.signInWithPopup(auth, google)).user; }
       catch (e) { const pass = e.code === 'auth/credential-already-in-use' && A.GoogleAuthProvider.credentialFromError(e); if (!pass) throw e; user = (await A.signInWithCredential(auth, pass)).user; }
-      await entered(user).catch(() => tell('You are signed in, but your games could not be saved just now. They are still on this phone.'));
+      await entered(user).catch(() => () => tell('You are signed in, but your games could not be saved just now. They are still on this phone.'));
+      return true;
     } catch (e) {
       if (/popup-closed|cancelled-popup/.test(e.code)) return;
-      tell(/popup-blocked|not-supported|disallowed/.test(e.code) ? 'Google can’t open here. Open this page in Safari or Chrome and try again.' : 'That didn’t work. Check your connection and try again.');
+      sorry(/popup-blocked/.test(e.code) ? 'Your browser stopped Google’s window from opening. Tap the button again, or open this page in Safari or Chrome.' : /not-supported|disallowed/.test(e.code) ? 'Google can’t open here. Open this page in Safari or Chrome and try again.' : 'That didn’t work. Check your connection and try again.');
     }
-  };
+  }
+  $('signin').onclick = signIn;
+  // From the front page, a new player goes straight on to today's map.
+  $('join-in').onclick = async () => { const b = $('join-in'); b.disabled = true; try { if (await signIn() && saved.get(today).length < PICKS) $('play').click(); } finally { b.disabled = false; } };
   $('signout').onclick = async () => { const { A, auth } = await load(); await A.signOut(auth); keep.set('google'); paint(null); };
   $('erase').onclick = async () => {
     const b = $('erase'); if (!b.dataset.sure) { b.dataset.sure = '1'; b.textContent = 'Tap again to delete everything'; return; }
@@ -75,7 +80,7 @@ if (config) {
   };
 
   window.Cloud = { finish }; $('account').hidden = $('privacy').hidden = false; paint(null); window.Game.counts();
-  // Safari only opens the Google window straight after a tap, so be ready before the button is on screen.
-  new IntersectionObserver((v, o) => { if (v.some(x => x.isIntersecting)) { o.disconnect(); load().then(c => paint(c.auth.currentUser)).catch(() => {}); } }, { rootMargin: '600px' }).observe($('account'));
-  if (keep.get('google')) load().then(c => { paint(c.auth.currentUser); return sync(); }).catch(() => {});
+  // Safari only opens the Google window straight after a tap, so Firebase is fetched as soon as the page has settled.
+  const known = keep.get('google'), wake = () => load().then(c => { const u = c.auth.currentUser; if (!named(u)) keep.set('google'); paint(u); if (named(u)) return sync(); }).catch(() => { if (!known) window.Game.join(false); });
+  known ? wake() : document.readyState === 'complete' ? setTimeout(wake, 300) : addEventListener('load', () => setTimeout(wake, 300));
 }

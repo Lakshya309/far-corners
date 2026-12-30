@@ -7,11 +7,18 @@ const today = dayNow(), scene = new Scene($('scene'));
 let deck, day, practice, chart, picks = [], over = false, run = 0;
 
 /* ---------- home ---------- */
-let allPast = false; $('older').onclick = () => { allPast = true; paintHome(); };
+let allPast = false, joinable = false, turns;
+/* A guest sees the kind of name a map earns, or the one they have already won, and what signing in does for it. */
+function paintJoin() {
+  clearInterval(turns); $('join').hidden = !joinable; $('join').parentElement.classList.toggle('inviting', joinable); $('join-in').hidden = !joinable; $('play').className = joinable ? 'quiet' : 'go'; if (!joinable) return;
+  const l = saved.get(today), won = l.length === PICKS && nameFor(l, deckOf((today - 1) % DECKS.length)), tries = ['volans', 'pelagicus', 'maximus', 'terrestris', 'vagans']; let i = 0;
+  $('epithet').textContent = won ? won.epithet : tries[0]; $('joinline').textContent = won ? 'That’s your name for today. Sign in to keep it, along with your streak.' : 'Your five animals earn you a Latin name. Sign in to keep every one, and your streak.';
+  if (!won && !matchMedia('(prefers-reduced-motion:reduce)').matches) turns = setInterval(() => { if (!game.hidden || document.hidden) return; const e = $('epithet'); e.textContent = tries[++i % tries.length]; e.classList.remove('turn'); void e.offsetWidth; e.classList.add('turn'); }, 2200);
+} $('older').onclick = () => { allPast = true; paintHome(); };
 function paintHome() {
   const t = deckOf((today - 1) % DECKS.length), n = saved.get(today).length, s = saved.stats(today);
   $('todayline').textContent = n === PICKS ? `Day ${today} is done. You charted ${t.score(saved.get(today))}%.` : `Day ${today}: ${t.name.toLowerCase()}`;
-  $('play').textContent = n === PICKS ? 'See your map' : n ? 'Carry on' : 'Play today’s chart';
+  $('play').textContent = n === PICKS ? 'See your map' : n ? 'Carry on' : joinable ? 'Play anonymously' : 'Play today’s chart'; paintJoin();
   // Today, tomorrow, then the maps already gone by, newest first. Later ones stay a surprise.
   const first = (today - 1) % DECKS.length, n0 = DECKS.length, gone = Array.from({ length: Math.min(today - 1, n0 - 2) }, (_, k) => (first - 1 - k + n0) % n0), list = [first, (first + 1) % n0, ...(allPast ? gone : gone.slice(0, 4))];
   $('older').hidden = allPast || gone.length <= 4;
@@ -220,7 +227,7 @@ document.addEventListener('visibilitychange', () => { if (!document.hidden && da
 paintHome(); demo();
 /* counts: the account code has loaded, perhaps after a finished chart was already open.
    synced: a signed-in player's games arrived from another device. */
-window.Game = { counts() { if (over && !lesson && !game.hidden) tally(); }, synced() { if (game.hidden) return paintHome(); if (!lesson && !practice && saved.get(day).length > picks.length) playToday(); } };
+window.Game = { join(on) { if (joinable === on) return; joinable = on; paintHome(); }, counts() { if (over && !lesson && !game.hidden) tally(); }, synced() { if (game.hidden) return paintHome(); if (!lesson && !practice && saved.get(day).length > picks.length) playToday(); } };
 if (location.hash === '#play') playToday(); else if (location.hash === '#learn') learn();
 document.fonts?.ready.then(() => chart?.settle());
 }

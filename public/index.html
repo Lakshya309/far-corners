@@ -29,7 +29,14 @@
     </div>
     <div class="today">
       <div class="line"><p id="todayline"></p><button id="learn" class="plain" type="button">How to play</button></div>
-      <button id="play" class="go" type="button">Play today’s chart</button>
+      <div id="join" hidden>
+        <p id="joinname"><i>Nauta</i> <i id="epithet"></i></p>
+        <p id="joinline" aria-live="polite"></p>
+      </div>
+      <div class="enter">
+        <button id="join-in" class="go" type="button" hidden>Sign in with Google</button>
+        <button id="play" class="go" type="button">Play today’s chart</button>
+      </div>
     </div>
   </section>
 
