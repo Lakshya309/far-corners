@@ -1,0 +1,37 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Midnight at the start of a chart's day in the earliest time zone (UTC+14). Day 1 is 29 December 2026.
+    function opens(day) { return timestamp.date(2026, 12, 29) + duration.value(int(day) - 1, 'd') - duration.value(14, 'h'); }
+    function me(uid) { return request.auth != null && request.auth.uid == uid; }
+
+    // A player's own games. Nobody else can read them.
+    match /users/{uid} {
+      allow get, delete: if me(uid);
+      allow create, update: if me(uid)
+        && request.auth.token.firebase.sign_in_provider != 'anonymous'
+        && request.resource.data.keys().hasOnly(['days', 'at'])
+        && request.resource.data.keys().hasAll(['days', 'at'])
+        && request.resource.data.days is map && request.resource.data.days.size() <= 4000
+        && request.resource.data.at == request.time;
+    }
+
+    // One finished chart per player per day: written once, while that day is on, and never changed.
+    match /results/{day}/players/{uid} {
+      function name(i) { return request.resource.data.picks[i] is string && request.resource.data.picks[i].size() < 60; }
+      allow create: if me(uid)
+        && day.matches('^[1-9][0-9]{0,4}$')
+        && request.time >= opens(day) && request.time < opens(day) + duration.value(52, 'h')
+        && request.resource.data.keys().hasOnly(['picks', 'score', 'at'])
+        && request.resource.data.keys().hasAll(['picks', 'score', 'at'])
+        && request.resource.data.picks is list && request.resource.data.picks.size() == 5
+        && request.resource.data.picks.toSet().size() == 5
+        && name(0) && name(1) && name(2) && name(3) && name(4)
+        && request.resource.data.score is int && request.resource.data.score >= 0 && request.resource.data.score <= 100
+        && request.resource.data.at == request.time;
+      allow delete: if me(uid);
+      // Counting is open only to people who have finished that chart, so nobody can peek first.
+      allow list: if request.auth != null && exists(/databases/$(database)/documents/results/$(day)/players/$(request.auth.uid));
+    }
+  }
+}

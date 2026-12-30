@@ -1,0 +1,430 @@
+[
+ {
+  "name": "17-year periodical cicada",
+  "sci": "Magicicada septendecim",
+  "class": "Insecta",
+  "order": "Hemiptera",
+  "weight_g": 1.2,
+  "weight_src": "https://www.cicadamania.com/cicadas/70000-magicicada-one-adult-american/",
+  "age_yr": 17,
+  "age_src": "https://en.wikipedia.org/wiki/Magicicada_septendecim",
+  "note": "Female about 1.2 g (cicadamania citing Karban 2014). Median egg-to-adult-death about 17 years; same page says range 13-21 years.",
+  "aliases": [
+   "cicada",
+   "periodical cicada",
+   "17 year cicada"
+  ]
+ },
+ {
+  "name": "Desert locust",
+  "sci": "Schistocerca gregaria",
+  "class": "Insecta",
+  "order": "Orthoptera",
+  "weight_g": 2,
+  "weight_src": "https://en.wikipedia.org/wiki/Desert_locust",
+  "age_yr": 0.5,
+  "age_src": "https://en.wikipedia.org/wiki/Desert_locust",
+  "note": "Average mass about 2 g; lives 3-6 months (upper bound used). FAO gives 3-5 months.",
+  "aliases": [
+   "locust"
+  ]
+ },
+ {
+  "name": "House cricket",
+  "sci": "Acheta domesticus",
+  "class": "Insecta",
+  "order": "Orthoptera",
+  "weight_g": 0.45,
+  "weight_src": "https://highfieldbc.co.uk/wp-content/uploads/2019/01/Acheta_Factsheet.pdf",
+  "age_yr": 0.704,
+  "age_src": "https://link.springer.com/article/10.1007/s11692-012-9160-0",
+  "note": "SHAKY. New adult female 0.4-0.5 g (midpoint; search excerpt, males not given). Age: upper end of maximal longevity 86-257 days across treatments (search excerpt; start point and species not explicit in excerpt).",
+  "aliases": [
+   "cricket"
+  ]
+ },
+ {
+  "name": "Two-spotted field cricket",
+  "sci": "Gryllus bimaculatus",
+  "class": "Insecta",
+  "order": "Orthoptera",
+  "weight_g": 0.694,
+  "weight_src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4718538",
+  "age_yr": null,
+  "age_src": null,
+  "note": "Male adults 695 and 692 mg (group means); females not given. No maximum total lifespan found (egg-to-adult 37-45 days only).",
+  "aliases": [
+   "field cricket"
+  ]
+ },
+ {
+  "name": "Wetapunga",
+  "sci": "Deinacrida heteracantha",
+  "class": "Insecta",
+  "order": "Orthoptera",
+  "weight_g": 19.7,
+  "weight_src": "https://en.wikipedia.org/wiki/Deinacrida_heteracantha",
+  "age_yr": 2,
+  "age_src": "https://en.wikipedia.org/wiki/Deinacrida_heteracantha",
+  "note": "Adult females average 32 g, males 7.4 g (midpoint 19.7). Gravid captive females up to 70 g. Lives up to two years.",
+  "aliases": [
+   "giant weta",
+   "weta"
+  ]
+ },
+ {
+  "name": "Indian stick insect",
+  "sci": "Carausius morosus",
+  "class": "Insecta",
+  "order": "Phasmatodea",
+  "weight_g": null,
+  "weight_src": null,
+  "age_yr": 1,
+  "age_src": "https://dubiaroaches.com/blogs/invert-care/indian-stick-insect-care-sheet",
+  "note": "Total lifespan generally about one year (care sheet, weak source; typical, not a record). No adult mass found.",
+  "aliases": [
+   "stick insect"
+  ]
+ },
+ {
+  "name": "Giant prickly stick insect",
+  "sci": "Extatosoma tiaratum",
+  "class": "Insecta",
+  "order": "Phasmatodea",
+  "weight_g": 25,
+  "weight_src": "https://www.theanimalfacts.com/insects-spiders/spiny-leaf-insect",
+  "age_yr": 1.5,
+  "age_src": "https://australian.museum/learn/animals/insects/leaf-and-stick-insects-order-phasmatodea/",
+  "note": "Female average 25 g, male about half (female figure used; fact site). Females survive up to 18 months (museum); fact site says about 2 years in captivity.",
+  "aliases": [
+   "spiny leaf insect",
+   "macleay's spectre"
+  ]
+ },
+ {
+  "name": "European mantis",
+  "sci": "Mantis religiosa",
+  "class": "Insecta",
+  "order": "Mantodea",
+  "weight_g": 4.5,
+  "weight_src": "https://biologydictionary.net/?p=18264",
+  "age_yr": 1,
+  "age_src": "https://en.wikipedia.org/wiki/European_mantis",
+  "note": "SHAKY weight: 4-5 g (general site, midpoint). Females live about 11-12 months, males 7-8.",
+  "aliases": [
+   "praying mantis",
+   "mantis"
+  ]
+ },
+ {
+  "name": "German cockroach",
+  "sci": "Blattella germanica",
+  "class": "Insecta",
+  "order": "Blattodea",
+  "weight_g": 0.105,
+  "weight_src": "https://animaldiversity.org/accounts/Blattella_germanica/",
+  "age_yr": 0.932,
+  "age_src": "https://njaes.rutgers.edu/fs1322/",
+  "note": "Adults 0.1-0.12 g, average 0.105. Age: female adult up to 280 days (Rutgers) + nymph 60 days (NC State/UF, https://content.ces.ncsu.edu/biology-behavior-of-the-german-cockroach) = 340 days. Sum of search-excerpt figures.",
+  "aliases": []
+ },
+ {
+  "name": "American cockroach",
+  "sci": "Periplaneta americana",
+  "class": "Insecta",
+  "order": "Blattodea",
+  "weight_g": 0.85,
+  "weight_src": "https://www.bio.umass.edu/biology/kunkel/roach_model.html",
+  "age_yr": 4.05,
+  "age_src": "https://animaldiversity.org/accounts/Periplaneta_americana/",
+  "note": "SHAKY. Unfed adult female 850 mg (search excerpt; page did not load). Age: max adult 913 days + average egg-to-adult 600 days less about 35-day egg stage (https://pmc.ncbi.nlm.nih.gov/articles/PMC9225176) = 1478 days; combined, not a single record.",
+  "aliases": [
+   "cockroach",
+   "roach"
+  ]
+ },
+ {
+  "name": "Madagascar hissing cockroach",
+  "sci": "Gromphadorhina portentosa",
+  "class": "Insecta",
+  "order": "Blattodea",
+  "weight_g": 16,
+  "weight_src": "https://extension.okstate.edu/fact-sheets/madagascar-hissing-cockroaches-information-and-care.html",
+  "age_yr": 5,
+  "age_src": "https://animaldiversity.org/accounts/Gromphadorhina_portentosa/",
+  "note": "Weight about 1/4 to 7/8 oz (7-25 g), midpoint (search excerpt; page returned 403). National Geographic: up to 0.8 oz. Lives up to five years.",
+  "aliases": [
+   "hissing cockroach"
+  ]
+ },
+ {
+  "name": "Giant burrowing cockroach",
+  "sci": "Macropanesthia rhinoceros",
+  "class": "Insecta",
+  "order": "Blattodea",
+  "weight_g": 30,
+  "weight_src": "https://en.wikipedia.org/wiki/Giant_burrowing_cockroach",
+  "age_yr": 10,
+  "age_src": "https://en.wikipedia.org/wiki/Giant_burrowing_cockroach",
+  "note": "'Can weigh up to 30-35 g' (lower value used; no typical mean found). Up to ten years in captivity; same page also says maximum eight.",
+  "aliases": [
+   "rhinoceros cockroach"
+  ]
+ },
+ {
+  "name": "Common bed bug",
+  "sci": "Cimex lectularius",
+  "class": "Insecta",
+  "order": "Hemiptera",
+  "weight_g": 0.0051,
+  "weight_src": "https://link.springer.com/article/10.1038/s41598-021-81271-y",
+  "age_yr": 0.92,
+  "age_src": "https://pubs.ext.vt.edu/ENTO/ENTO-8/ENTO-8.html",
+  "note": "Unfed mated female 5.07 mg (search excerpt; page returned 503). Age: adult up to 300 days in lab + 37 days egg-to-adult = 337 days (includes egg stage); same page says adults almost 12 months.",
+  "aliases": [
+   "bed bug",
+   "bedbug"
+  ]
+ },
+ {
+  "name": "Head louse",
+  "sci": "Pediculus humanus capitis",
+  "class": "Insecta",
+  "order": "Psocodea",
+  "weight_g": 0.00068,
+  "weight_src": "https://cob.silverchair.com/jeb/article/225/7/jeb244041/275067/Sucking-lice-and-spiracular-transpiration-turning",
+  "age_yr": 0.101,
+  "age_src": "https://www.cdc.gov/dpdx/pediculosis/index.html",
+  "note": "Adult female 0.677 mg (search excerpt). Nymph about 7 days + adult up to 30 days = 37 days.",
+  "aliases": [
+   "louse",
+   "lice",
+   "head lice"
+  ]
+ },
+ {
+  "name": "Pea aphid",
+  "sci": "Acyrthosiphon pisum",
+  "class": "Insecta",
+  "order": "Hemiptera",
+  "weight_g": null,
+  "weight_src": null,
+  "age_yr": 0.11,
+  "age_src": "https://en.wikipedia.org/wiki/Pea_aphid",
+  "note": "SHAKY age: adult about 30 days (flagged citation needed) + nymph 7-10 days (search excerpt) = about 40 days; typical, not a maximum. Only dry mass found (about 1 mg at puberty).",
+  "aliases": [
+   "aphid",
+   "greenfly"
+  ]
+ },
+ {
+  "name": "European stag beetle",
+  "sci": "Lucanus cervus",
+  "class": "Insecta",
+  "order": "Coleoptera",
+  "weight_g": 4,
+  "weight_src": "https://www.nhm.ac.uk/discover/stag-beetles.html",
+  "age_yr": 7,
+  "age_src": "https://www.nhm.ac.uk/discover/stag-beetles.html",
+  "note": "2-6 g (midpoint). Live three to seven years on average, mostly as larva (upper bound used).",
+  "aliases": [
+   "stag beetle"
+  ]
+ },
+ {
+  "name": "Hercules beetle",
+  "sci": "Dynastes hercules",
+  "class": "Insecta",
+  "order": "Coleoptera",
+  "weight_g": 25.15,
+  "weight_src": "https://animaldiversity.org/accounts/Dynastes_hercules/",
+  "age_yr": 2.75,
+  "age_src": "https://animaldiversity.org/accounts/Dynastes_hercules/",
+  "note": "Male average 34 g, female 16.3 g (midpoint). Potential 34 months including 1-month egg stage, so 33 months from hatching. Artificial conditions.",
+  "aliases": []
+ },
+ {
+  "name": "Goliath beetle",
+  "sci": "Goliathus goliatus",
+  "class": "Insecta",
+  "order": "Coleoptera",
+  "weight_g": 45,
+  "weight_src": "https://en.wikipedia.org/wiki/Goliathus",
+  "age_yr": 1.33,
+  "age_src": "https://en.wikipedia.org/wiki/Goliathus",
+  "note": "SHAKY, genus-level. Adults about half of larval 80-100 g. Age: larva about 4 months (search excerpt, Orkin/G. regius) + adult about a year in captivity.",
+  "aliases": []
+ },
+ {
+  "name": "European rhinoceros beetle",
+  "sci": "Oryctes nasicornis",
+  "class": "Insecta",
+  "order": "Coleoptera",
+  "weight_g": null,
+  "weight_src": null,
+  "age_yr": 4,
+  "age_src": "https://en.wikipedia.org/wiki/European_rhinoceros_beetle",
+  "note": "Development 2-4 years; adult a few months more (not added), so 4 is a floor. No adult mass found.",
+  "aliases": [
+   "rhinoceros beetle",
+   "rhino beetle"
+  ]
+ },
+ {
+  "name": "Seven-spot ladybird",
+  "sci": "Coccinella septempunctata",
+  "class": "Insecta",
+  "order": "Coleoptera",
+  "weight_g": 0.0388,
+  "weight_src": "https://bio.vu.nl/thb/deb/deblab/add_my_pet/entries_web/Coccinella_septempunctata/Coccinella_septempunctata_res.html",
+  "age_yr": 2,
+  "age_src": "https://animaldiversity.org/accounts/Coccinella_septempunctata/",
+  "note": "Female wet weight 38.8 mg after emergence (AmP, search excerpt; page timed out). Adult lifespan 1-2 years; larval weeks not added.",
+  "aliases": [
+   "ladybug",
+   "ladybird"
+  ]
+ },
+ {
+  "name": "Common glow-worm",
+  "sci": "Lampyris noctiluca",
+  "class": "Insecta",
+  "order": "Coleoptera",
+  "weight_g": null,
+  "weight_src": null,
+  "age_yr": 3.04,
+  "age_src": "https://www.oulu.fi/evolbehav/glowworm/info.html",
+  "note": "Larva one to three years + adult 10-15 days. No adult mass found.",
+  "aliases": [
+   "glow worm",
+   "glowworm"
+  ]
+ },
+ {
+  "name": "Common dor beetle",
+  "sci": "Geotrupes stercorarius",
+  "class": "Insecta",
+  "order": "Coleoptera",
+  "weight_g": null,
+  "weight_src": null,
+  "age_yr": 3,
+  "age_src": "https://ebsco.com/research-starters/zoology/dor-beetle",
+  "note": "Lifespan 18 months to three years. Weight left null: the only figure found (247.8 +/- 120 mg, https://bmczool.biomedcentral.com/articles/10.1186/s40850-021-00089-3, search excerpt only) does not say fresh or dry.",
+  "aliases": [
+   "dung beetle",
+   "dor beetle"
+  ]
+ },
+ {
+  "name": "Mealworm beetle",
+  "sci": "Tenebrio molitor",
+  "class": "Insecta",
+  "order": "Coleoptera",
+  "weight_g": 0.0875,
+  "weight_src": "https://www.mdpi.com/2304-8158/12/9/1891",
+  "age_yr": 1.73,
+  "age_src": "https://feedipedia.review.fao.org/node/16401",
+  "note": "Adult about 87.5 mg (other studies 46.5-121 mg). Whole life cycle 280-630 days (upper bound). Both from search excerpts.",
+  "aliases": [
+   "mealworm",
+   "darkling beetle"
+  ]
+ },
+ {
+  "name": "Colorado potato beetle",
+  "sci": "Leptinotarsa decemlineata",
+  "class": "Insecta",
+  "order": "Coleoptera",
+  "weight_g": 0.11,
+  "weight_src": "https://en.wikipedia.org/wiki/Colorado_potato_beetle",
+  "age_yr": 2,
+  "age_src": "https://biokids.umich.edu/critters/Leptinotarsa_decemlineata",
+  "note": "50-170 mg (midpoint). Recorded maximum 24 months in the wild.",
+  "aliases": [
+   "potato beetle",
+   "potato bug"
+  ]
+ },
+ {
+  "name": "Golden buprestid",
+  "sci": "Buprestis aurulenta",
+  "class": "Insecta",
+  "order": "Coleoptera",
+  "weight_g": null,
+  "weight_src": null,
+  "age_yr": 47,
+  "age_src": "https://en.wikipedia.org/wiki/Buprestis_aurulenta",
+  "note": "At least 47 years as larva (1983 Essex staircase), delayed development in seasoned timber, not normal life cycle. UF Book of Insect Records says 51 years (search excerpt only; page 404). No mass found.",
+  "aliases": [
+   "jewel beetle"
+  ]
+ },
+ {
+  "name": "Common earwig",
+  "sci": "Forficula auricularia",
+  "class": "Insecta",
+  "order": "Dermaptera",
+  "weight_g": null,
+  "weight_src": null,
+  "age_yr": 1,
+  "age_src": "https://animaldiversity.org/accounts/Forficula_auricularia/",
+  "note": "Typical wild lifespan 1 year (not a maximum). No adult mass found.",
+  "aliases": [
+   "earwig"
+  ]
+ },
+ {
+  "name": "Silverfish",
+  "sci": "Lepisma saccharinum",
+  "class": "Insecta",
+  "order": "Zygentoma",
+  "weight_g": null,
+  "weight_src": null,
+  "age_yr": 8,
+  "age_src": "https://animaldiversity.org/accounts/Lepisma_saccharina/",
+  "note": "Usually 2-8 years, range high 8; other sources say 3-4. Only a 7 mg adult/immature cutoff found, not a typical mass.",
+  "aliases": []
+ },
+ {
+  "name": "Common pond skater",
+  "sci": "Gerris lacustris",
+  "class": "Insecta",
+  "order": "Hemiptera",
+  "weight_g": null,
+  "weight_src": null,
+  "age_yr": 0.58,
+  "age_src": "https://www.buglife.org.uk/bugs/bug-directory/common-pond-skater/",
+  "note": "6 weeks egg to adult (42 d) + up to 6 months adult (183 d) - about 13 d egg stage (https://en.wikipedia.org/wiki/Gerris_lacustris) = 212 days. Buglife figures from search excerpt; page returned 403. No species mass found.",
+  "aliases": [
+   "pond skater",
+   "water strider"
+  ]
+ },
+ {
+  "name": "Giant water bug",
+  "sci": "Lethocerus americanus",
+  "class": "Insecta",
+  "order": "Hemiptera",
+  "weight_g": null,
+  "weight_src": null,
+  "age_yr": null,
+  "age_src": null,
+  "note": "No adult mass or reliable lifespan found.",
+  "aliases": [
+   "water bug",
+   "toe biter"
+  ]
+ },
+ {
+  "name": "Titan beetle",
+  "sci": "Titanus giganteus",
+  "class": "Insecta",
+  "order": "Coleoptera",
+  "weight_g": 37.5,
+  "weight_src": "https://www.mdpi.com/2075-4450/11/2/120",
+  "age_yr": null,
+  "age_src": null,
+  "note": "One male, 37.5 g and 155 mm (only measured individual, not a population typical). Larvae never documented, so total lifespan unknown; adults live a few weeks.",
+  "aliases": []
+ }
+]

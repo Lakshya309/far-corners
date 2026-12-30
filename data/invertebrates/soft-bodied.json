@@ -1,0 +1,680 @@
+[
+ {
+  "name": "Ocean quahog",
+  "sci": "Arctica islandica",
+  "class": "Bivalvia",
+  "order": "Venerida",
+  "weight_g": 227,
+  "weight_src": "https://stg-vdacs-seafood.virginiainteractive.org/?p=178",
+  "age_yr": 507,
+  "age_src": "https://en.wikipedia.org/wiki/Ocean_quahog",
+  "note": "Weight: adults average one-half pound each (seafood fact sheet, search excerpt). Age: the specimen \"Ming\", 507 yr from shell growth bands.",
+  "aliases": [
+   "quahog",
+   "ocean clam"
+  ]
+ },
+ {
+  "name": "Giant clam",
+  "sci": "Tridacna gigas",
+  "class": "Bivalvia",
+  "order": "Cardiida",
+  "weight_g": 200000,
+  "weight_src": "https://animaldiversity.org/accounts/Tridacna_gigas",
+  "age_yr": 100,
+  "age_src": "https://en.wikipedia.org/wiki/Giant_clam",
+  "note": "Weight: average mass 200 kg. Age: more than 100 yr (estimate; Wikipedia words it as average wild lifespan).",
+  "aliases": [
+   "giant clam"
+  ]
+ },
+ {
+  "name": "Pacific geoduck",
+  "sci": "Panopea generosa",
+  "class": "Bivalvia",
+  "order": "Adapedonta",
+  "weight_g": 1000,
+  "weight_src": "https://www.dfo-mpo.gc.ca/species-especes/profiles-profils/geoduck-clam-panope-pac-eng.html",
+  "age_yr": 180,
+  "age_src": "https://www.dfo-mpo.gc.ca/species-especes/profiles-profils/geoduck-clam-panope-pac-eng.html",
+  "note": "Weight: average about 1 kg (WDFW survey page gives 1,100 g). Age: \"over 180 years\" (DFO); other pages give 146, 168 or 179.",
+  "aliases": [
+   "geoduck"
+  ]
+ },
+ {
+  "name": "Blue mussel",
+  "sci": "Mytilus edulis",
+  "class": "Bivalvia",
+  "order": "Mytilida",
+  "weight_g": 4,
+  "weight_src": "https://animaldiversity.org/accounts/Mytilus_edulis/",
+  "age_yr": 24,
+  "age_src": "https://animaldiversity.org/accounts/Mytilus_edulis/",
+  "note": "Weight: midpoint of typical 1.4-6.5 g. Age: wild 18-24 yr.",
+  "aliases": [
+   "mussel"
+  ]
+ },
+ {
+  "name": "Pacific oyster",
+  "sci": "Magallana gigas",
+  "class": "Bivalvia",
+  "order": "Ostreida",
+  "weight_g": 85,
+  "weight_src": "https://www.seafish.org/responsible-sourcing/aquaculture/aquaculture-species-profiles-web-tool/aquaculture-profiles/oysters/sources-quantities-and-cultivation-methods/",
+  "age_yr": 30,
+  "age_src": "https://en.wikipedia.org/wiki/Pacific_oyster",
+  "note": "Also known as Crassostrea gigas. Weight: midpoint of market size 70-100 g live, shell on (search excerpt). Age: unharvested oysters can live up to 30 yr.",
+  "aliases": [
+   "oyster"
+  ]
+ },
+ {
+  "name": "Freshwater pearl mussel",
+  "sci": "Margaritifera margaritifera",
+  "class": "Bivalvia",
+  "order": "Unionida",
+  "weight_g": 86.2,
+  "weight_src": "https://link.springer.com/article/10.1007/s10750-025-06047-1",
+  "age_yr": 250,
+  "age_src": "https://en.wikipedia.org/wiki/Freshwater_pearl_mussel",
+  "note": "Weight: adults about 80-100 yr old, 86.2 +/- 19.1 g wet, one German catchment. Age: estimate of 210-250 yr (Zyuganov); oldest specimen ring-aged in Europe cited as 134 yr.",
+  "aliases": [
+   "pearl mussel"
+  ]
+ },
+ {
+  "name": "Great scallop",
+  "sci": "Pecten maximus",
+  "class": "Bivalvia",
+  "order": "Pectinida",
+  "weight_g": null,
+  "weight_src": null,
+  "age_yr": 22,
+  "age_src": "https://marlin.ac.uk/biotic/browse.php?sp=4236",
+  "note": "Age: maximum about 22 yr (Minchin 2003, search excerpt). Only dry mass found for weight.",
+  "aliases": [
+   "scallop",
+   "king scallop"
+  ]
+ },
+ {
+  "name": "Queen conch",
+  "sci": "Aliger gigas",
+  "class": "Gastropoda",
+  "order": "Littorinimorpha",
+  "weight_g": 1800,
+  "weight_src": "https://dimensions.com/element/queen-conch-strombus-gigas",
+  "age_yr": 30,
+  "age_src": "https://fisheries.noaa.gov/species/queen-conch",
+  "note": "Weight: midpoint of 3-5 lb (1.36-2.27 kg), general reference site. Age: up to 30 yr (NOAA); some pages say 40.",
+  "aliases": [
+   "conch"
+  ]
+ },
+ {
+  "name": "Garden snail",
+  "sci": "Cornu aspersum",
+  "class": "Gastropoda",
+  "order": "Stylommatophora",
+  "weight_g": 11,
+  "weight_src": "https://dimensions.com/element/garden-snail-cornu-aspersum",
+  "age_yr": 5,
+  "age_src": "https://dimensions.com/element/garden-snail-cornu-aspersum",
+  "note": "Weight: midpoint of 7-15 g. Age: typically 2-5 yr; upper figure used.",
+  "aliases": [
+   "snail",
+   "garden snail"
+  ]
+ },
+ {
+  "name": "Giant African snail",
+  "sci": "Lissachatina fulica",
+  "class": "Gastropoda",
+  "order": "Stylommatophora",
+  "weight_g": 32,
+  "weight_src": "https://animaldiversity.org/accounts/Achatina_fulica",
+  "age_yr": 10,
+  "age_src": "https://animaldiversity.org/accounts/Achatina_fulica",
+  "note": "Also known as Achatina fulica. Weight: average mass 32 g (other pages give far more). Age: wild maximum 10 yr.",
+  "aliases": [
+   "giant african land snail",
+   "african snail"
+  ]
+ },
+ {
+  "name": "Common limpet",
+  "sci": "Patella vulgata",
+  "class": "Gastropoda",
+  "order": "Patellogastropoda",
+  "weight_g": null,
+  "weight_src": null,
+  "age_yr": 16,
+  "age_src": "https://sealifebase.ca/summary/2975",
+  "note": "Age: reported maximum 16 yr (search excerpt). Only dry mass (1.9 g ultimate) found for weight.",
+  "aliases": [
+   "limpet"
+  ]
+ },
+ {
+  "name": "Leopard slug",
+  "sci": "Limax maximus",
+  "class": "Gastropoda",
+  "order": "Stylommatophora",
+  "weight_g": null,
+  "weight_src": null,
+  "age_yr": 3,
+  "age_src": "https://en.wikipedia.org/wiki/Limax_maximus",
+  "note": "Age: lifespan 2.5-3 yr. No reliable weight found.",
+  "aliases": [
+   "slug",
+   "leopard slug"
+  ]
+ },
+ {
+  "name": "Red abalone",
+  "sci": "Haliotis rufescens",
+  "class": "Gastropoda",
+  "order": "Lepetellida",
+  "weight_g": null,
+  "weight_src": null,
+  "age_yr": 35,
+  "age_src": "https://www.aquariumofpacific.org/onlinelearningcenter/species/red_abalone",
+  "note": "Age: about 30-35 yr. No whole-animal weight found.",
+  "aliases": [
+   "abalone"
+  ]
+ },
+ {
+  "name": "Yellow Pacific cone snail",
+  "sci": "Conus flavidus",
+  "class": "Gastropoda",
+  "order": "Neogastropoda",
+  "weight_g": null,
+  "weight_src": null,
+  "age_yr": 20,
+  "age_src": "https://animaldiversity.org/accounts/Conus/",
+  "note": "Age: reaches 20 yr (ADW genus account citing Perron 1986). No weight found.",
+  "aliases": [
+   "cone snail"
+  ]
+ },
+ {
+  "name": "Giant Pacific octopus",
+  "sci": "Enteroctopus dofleini",
+  "class": "Cephalopoda",
+  "order": "Octopoda",
+  "weight_g": 30000,
+  "weight_src": "https://www.seattleaquarium.org/animals/giant-pacific-octopus",
+  "age_yr": 5,
+  "age_src": "https://animaldiversity.org/accounts/Enteroctopus_dofleini/",
+  "note": "Weight: adults 40-100 lb (18-45 kg), rounded midpoint; ADW says average 60 kg, Guinness about 15 kg. Age: average 4.5-5 yr.",
+  "aliases": [
+   "pacific octopus"
+  ]
+ },
+ {
+  "name": "Common octopus",
+  "sci": "Octopus vulgaris",
+  "class": "Cephalopoda",
+  "order": "Octopoda",
+  "weight_g": 3000,
+  "weight_src": "https://www.nationalgeographic.com/animals/invertebrates/facts/common-octopus",
+  "age_yr": 2,
+  "age_src": "https://www.nationalgeographic.com/animals/invertebrates/facts/common-octopus",
+  "note": "Weight: page gives 6.6-22 lb and says averages are much smaller than the maximum; low end (3 kg) used. Age: 1-2 yr.",
+  "aliases": [
+   "octopus"
+  ]
+ },
+ {
+  "name": "Greater blue-ringed octopus",
+  "sci": "Hapalochlaena lunulata",
+  "class": "Cephalopoda",
+  "order": "Octopoda",
+  "weight_g": 80,
+  "weight_src": "https://www.wikipedia.com/wiki/Hapalochlaena_lunulata",
+  "age_yr": 2,
+  "age_src": "https://www.wikipedia.com/wiki/Hapalochlaena_lunulata",
+  "note": "Weight: average about 80 g. Age: average about 2 yr (search excerpt).",
+  "aliases": [
+   "blue-ringed octopus",
+   "blue ringed octopus"
+  ]
+ },
+ {
+  "name": "Giant squid",
+  "sci": "Architeuthis dux",
+  "class": "Cephalopoda",
+  "order": "Oegopsida",
+  "weight_g": 200000,
+  "weight_src": "https://en.wikipedia.org/wiki/Giant_squid",
+  "age_yr": 5,
+  "age_src": "https://ocean.si.edu/node/109790",
+  "note": "Weight: one documented stranded female of 200 kg, not a population average. Age: no more than 5 yr from statolith rings; other studies range up to 14+.",
+  "aliases": [
+   "giant squid"
+  ]
+ },
+ {
+  "name": "Colossal squid",
+  "sci": "Mesonychoteuthis hamiltoni",
+  "class": "Cephalopoda",
+  "order": "Oegopsida",
+  "weight_g": 495000,
+  "weight_src": "https://tepapa.govt.nz/te-papa-celebrates-colossal-squid-s-100th-birthday",
+  "age_yr": null,
+  "age_src": null,
+  "note": "Weight: a single museum specimen of 495 kg (near record size). Lifespan unknown.",
+  "aliases": [
+   "colossal squid"
+  ]
+ },
+ {
+  "name": "Humboldt squid",
+  "sci": "Dosidicus gigas",
+  "class": "Cephalopoda",
+  "order": "Oegopsida",
+  "weight_g": 50000,
+  "weight_src": "https://animaldiversity.org/accounts/Dosidicus_gigas",
+  "age_yr": 2,
+  "age_src": "https://animaldiversity.org/accounts/Dosidicus_gigas",
+  "note": "Weight: MAXIMUM \"up to 50 kg\", no typical figure found. Age: about 1 yr, larger ones up to 2.",
+  "aliases": [
+   "humboldt squid",
+   "jumbo squid"
+  ]
+ },
+ {
+  "name": "Common cuttlefish",
+  "sci": "Sepia officinalis",
+  "class": "Cephalopoda",
+  "order": "Sepiida",
+  "weight_g": 3000,
+  "weight_src": "https://animaldiversity.org/accounts/Sepia_officinalis/",
+  "age_yr": 4,
+  "age_src": "https://www.marlin.ac.uk/species/detail/1098",
+  "note": "Weight: midpoint of 2-4 kg (upper-end adult sizes). Age: normally max 2 yr; some individuals reached 4 in culture.",
+  "aliases": [
+   "cuttlefish"
+  ]
+ },
+ {
+  "name": "Chambered nautilus",
+  "sci": "Nautilus pompilius",
+  "class": "Cephalopoda",
+  "order": "Nautilida",
+  "weight_g": 490,
+  "weight_src": "https://bio.vu.nl/thb/deb/deblab/add_my_pet/entries_web/Nautilus_pompilius/Nautilus_pompilius_res.html",
+  "age_yr": 20,
+  "age_src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3037366/",
+  "note": "Weight: model ultimate wet weight about 490 g (a Fiji study range of 347-630 g agrees). Age: exceeds 20 yr (estimate from recaptures).",
+  "aliases": [
+   "nautilus"
+  ]
+ },
+ {
+  "name": "Hawaiian bobtail squid",
+  "sci": "Euprymna scolopes",
+  "class": "Cephalopoda",
+  "order": "Sepiida",
+  "weight_g": 2.76,
+  "weight_src": "https://animaldiversity.org/accounts/Euprymna_scolopes",
+  "age_yr": 0.42,
+  "age_src": "https://animaldiversity.org/accounts/Euprymna_scolopes",
+  "note": "Weight: average 2.76 g. Age: 3-5 months in captivity; 5 months used.",
+  "aliases": [
+   "bobtail squid"
+  ]
+ },
+ {
+  "name": "Red sea urchin",
+  "sci": "Mesocentrotus franciscanus",
+  "class": "Echinoidea",
+  "order": "Camarodonta",
+  "weight_g": null,
+  "weight_src": null,
+  "age_yr": 200,
+  "age_src": "https://genomics.senescence.info/species/entry.php?species=Strongylocentrotus_franciscanus",
+  "note": "Age: estimates up to 200 yr in the wild (AnAge). No weight found.",
+  "aliases": [
+   "red urchin"
+  ]
+ },
+ {
+  "name": "Purple sea urchin",
+  "sci": "Strongylocentrotus purpuratus",
+  "class": "Echinoidea",
+  "order": "Camarodonta",
+  "weight_g": 465,
+  "weight_src": "https://bio.vu.nl/thb/deb/deblab/add_my_pet/entries_web/Strongylocentrotus_purpuratus/Strongylocentrotus_purpuratus_res.html",
+  "age_yr": 70,
+  "age_src": "https://www.aquariumofpacific.org/onlinelearningcenter/species/purple_sea_urchin",
+  "note": "Weight: MODEL ultimate (maximum) wet weight 465 g, not typical. Age: up to 70 yr (search excerpt).",
+  "aliases": [
+   "sea urchin",
+   "urchin"
+  ]
+ },
+ {
+  "name": "Common starfish",
+  "sci": "Asterias rubens",
+  "class": "Asteroidea",
+  "order": "Forcipulatida",
+  "weight_g": 60,
+  "weight_src": "https://www.mcsuk.org/ocean-learning/wildlife-a-z/common-starfish/",
+  "age_yr": 10,
+  "age_src": "https://www.mcsuk.org/ocean-learning/wildlife-a-z/common-starfish/",
+  "note": "Weight: midpoint of usual 30-90 g. Age: up to a decade, average 7-8 yr (search excerpt).",
+  "aliases": [
+   "starfish",
+   "sea star"
+  ]
+ },
+ {
+  "name": "Crown-of-thorns starfish",
+  "sci": "Acanthaster planci",
+  "class": "Asteroidea",
+  "order": "Valvatida",
+  "weight_g": null,
+  "weight_src": null,
+  "age_yr": 17,
+  "age_src": "https://animaldiversity.org/accounts/Acanthaster_planci",
+  "note": "Age: expected about 15-17 yr (estimate; wild lifespan unknown). No typical weight found.",
+  "aliases": [
+   "crown of thorns"
+  ]
+ },
+ {
+  "name": "Giant California sea cucumber",
+  "sci": "Apostichopus californicus",
+  "class": "Holothuroidea",
+  "order": "Synallactida",
+  "weight_g": 1000,
+  "weight_src": "https://www.dfo-mpo.gc.ca/species-especes/profiles-profils/giant-red-sea-cucumber-holothurie-pac-eng.html",
+  "age_yr": 12,
+  "age_src": "https://aquarium.org/animals/california-sea-cucumber/",
+  "note": "Weight: MAXIMUM \"up to a kilogram\". Age: up to 12 yr; DFO says longevity unknown.",
+  "aliases": [
+   "sea cucumber"
+  ]
+ },
+ {
+  "name": "Pacific sand dollar",
+  "sci": "Dendraster excentricus",
+  "class": "Echinoidea",
+  "order": "Clypeasteroida",
+  "weight_g": null,
+  "weight_src": null,
+  "age_yr": 15,
+  "age_src": "https://animaldiversity.org/accounts/Dendraster_excentricus/",
+  "note": "Age: wild 6-15 yr. No weight found.",
+  "aliases": [
+   "sand dollar"
+  ]
+ },
+ {
+  "name": "Lion's mane jellyfish",
+  "sci": "Cyanea capillata",
+  "class": "Scyphozoa",
+  "order": "Semaeostomeae",
+  "weight_g": null,
+  "weight_src": null,
+  "age_yr": 1,
+  "age_src": "https://bio.vu.nl/thb/deb/deblab/add_my_pet/entries_web/Cyanea_capillata/Cyanea_capillata_res.html",
+  "note": "Age: medusa 365 d. No reliable typical weight found.",
+  "aliases": [
+   "lion's mane",
+   "lions mane jellyfish"
+  ]
+ },
+ {
+  "name": "Moon jellyfish",
+  "sci": "Aurelia aurita",
+  "class": "Scyphozoa",
+  "order": "Semaeostomeae",
+  "weight_g": null,
+  "weight_src": null,
+  "age_yr": 2,
+  "age_src": "https://animaldiversity.org/accounts/Aurelia_aurita/",
+  "note": "Age: medusa usually 8-12 months, range 1-24 months. No reliable weight found.",
+  "aliases": [
+   "jellyfish",
+   "moon jelly"
+  ]
+ },
+ {
+  "name": "Australian box jellyfish",
+  "sci": "Chironex fleckeri",
+  "class": "Cubozoa",
+  "order": "Chirodropida",
+  "weight_g": 2000,
+  "weight_src": "https://animaldiversity.org/accounts/Chironex_fleckeri",
+  "age_yr": 0.75,
+  "age_src": "https://animaldiversity.org/accounts/Chironex_fleckeri",
+  "note": "Sea wasp. Weight: mass about 2 kg (likely large adults). Age: longest in captivity nine months.",
+  "aliases": [
+   "box jellyfish",
+   "sea wasp"
+  ]
+ },
+ {
+  "name": "Immortal jellyfish",
+  "sci": "Turritopsis dohrnii",
+  "class": "Hydrozoa",
+  "order": "Anthoathecata",
+  "weight_g": null,
+  "weight_src": null,
+  "age_yr": null,
+  "age_src": null,
+  "note": "No weight and no documented lifespan found.",
+  "aliases": [
+   "immortal jellyfish"
+  ]
+ },
+ {
+  "name": "Hydra",
+  "sci": "Hydra vulgaris",
+  "class": "Hydrozoa",
+  "order": "Anthoathecata",
+  "weight_g": null,
+  "weight_src": null,
+  "age_yr": 8,
+  "age_src": "https://www.uab.edu/shockcenter/?id=16&view=category",
+  "note": "Age: longest individual observation about 8 yr, the length of the study (PNAS cohorts covered two Hydra species). No wet weight found.",
+  "aliases": [
+   "hydra"
+  ]
+ },
+ {
+  "name": "Beadlet anemone",
+  "sci": "Actinia equina",
+  "class": "Anthozoa",
+  "order": "Actiniaria",
+  "weight_g": null,
+  "weight_src": null,
+  "age_yr": 66,
+  "age_src": "https://en.wikipedia.org/wiki/Granny_(sea_anemone)",
+  "note": "Age: \"Granny\", about 66 yr, mostly in captivity (birth year estimated). Only dry mass found.",
+  "aliases": [
+   "sea anemone",
+   "anemone"
+  ]
+ },
+ {
+  "name": "Giant barrel sponge",
+  "sci": "Xestospongia muta",
+  "class": "Demospongiae",
+  "order": "Haplosclerida",
+  "weight_g": null,
+  "weight_src": null,
+  "age_yr": 2300,
+  "age_src": "https://en.wikipedia.org/wiki/Giant_barrel_sponge",
+  "note": "Age: growth-model estimate, more than 2,300 yr for the largest individuals (search excerpt). No weight found.",
+  "aliases": [
+   "barrel sponge"
+  ]
+ },
+ {
+  "name": "Deep-sea glass sponge",
+  "sci": "Monorhaphis chuni",
+  "class": "Hexactinellida",
+  "order": "Amphidiscosida",
+  "weight_g": null,
+  "weight_src": null,
+  "age_yr": 11000,
+  "age_src": "https://www.iflscience.com/these-bizarre-antarctic-animals-can-live-for-11000-years-77133",
+  "note": "Age: isotope-based estimate about 11,000 yr, +/- about 3,000 (search excerpt). No weight found.",
+  "aliases": [
+   "glass sponge"
+  ]
+ },
+ {
+  "name": "Common earthworm",
+  "sci": "Lumbricus terrestris",
+  "class": "Clitellata",
+  "order": "Crassiclitellata",
+  "weight_g": 5.5,
+  "weight_src": "https://link.springer.com/article/10.1007/s11357-007-9037-9",
+  "age_yr": 9,
+  "age_src": "https://link.springer.com/article/10.1007/s11357-007-9037-9",
+  "note": "Weight: field average 5-6.25 g (9.5-11 g in culture). Age: about 5-9 yr in culture (search excerpt).",
+  "aliases": [
+   "earthworm",
+   "worm"
+  ]
+ },
+ {
+  "name": "Giant Gippsland earthworm",
+  "sci": "Megascolides australis",
+  "class": "Clitellata",
+  "order": "Crassiclitellata",
+  "weight_g": 200,
+  "weight_src": "https://collections.museumsvictoria.com.au/species/14381",
+  "age_yr": null,
+  "age_src": null,
+  "note": "Weight: average adult 200 g. No scientific lifespan figure; popular pages conflict (5 to 20 yr).",
+  "aliases": [
+   "gippsland earthworm"
+  ]
+ },
+ {
+  "name": "European medicinal leech",
+  "sci": "Hirudo medicinalis",
+  "class": "Clitellata",
+  "order": "Arhynchobdellida",
+  "weight_g": 3.75,
+  "weight_src": "https://agris.fao.org/search/ru/records/65df309e63b8185d9cab861e",
+  "age_yr": 27,
+  "age_src": "https://www.hirudotherapysociety.org/de/leech-biology/lifecycle",
+  "note": "Weight: midpoint of mature 2.5-5 g live. Age: recorded maximum up to 27 yr, hobby/therapy society page (search excerpt).",
+  "aliases": [
+   "leech",
+   "medicinal leech"
+  ]
+ },
+ {
+  "name": "Giant tube worm",
+  "sci": "Riftia pachyptila",
+  "class": "Polychaeta",
+  "order": "Sabellida",
+  "weight_g": 23,
+  "weight_src": "https://dimensions.com/element/giant-tube-worm-riftia-pachyptila",
+  "age_yr": null,
+  "age_src": null,
+  "note": "Weight: midpoint of 3-44 g. No sourced lifespan.",
+  "aliases": [
+   "tube worm",
+   "riftia"
+  ]
+ },
+ {
+  "name": "Cold-seep tube worm",
+  "sci": "Escarpia laminata",
+  "class": "Polychaeta",
+  "order": "Sabellida",
+  "weight_g": null,
+  "weight_src": null,
+  "age_yr": 300,
+  "age_src": "https://pure.psu.edu/en/publications/extreme-longevity-in-a-deep-sea-vestimentiferan-tubeworm-and-its-/",
+  "note": "Age: model estimate, some individuals older than 300 yr (Durkin et al. 2017, search excerpt). No weight found.",
+  "aliases": [
+   "seep tubeworm"
+  ]
+ },
+ {
+  "name": "Roundworm C. elegans",
+  "sci": "Caenorhabditis elegans",
+  "class": "Chromadorea",
+  "order": "Rhabditida",
+  "weight_g": 2.2e-06,
+  "weight_src": "https://wiki.wormbase.org/index.php/Worm_numbers",
+  "age_yr": 0.16,
+  "age_src": "https://genomics.senescence.info/species/entry.php?species=Caenorhabditis_elegans",
+  "note": "Weight: about 2.2 ug adult hermaphrodite, calculated from dimensions (search excerpt). Age: AnAge maximum 0.16 yr in captivity.",
+  "aliases": [
+   "c. elegans",
+   "nematode",
+   "roundworm"
+  ]
+ },
+ {
+  "name": "Rotifer",
+  "sci": "Brachionus plicatilis",
+  "class": "Monogononta",
+  "order": "Ploima",
+  "weight_g": 2.8e-06,
+  "weight_src": "https://bio.vu.nl/thb/deb/deblab/add_my_pet/entries_web/Brachionus_plicatilis/Brachionus_plicatilis_res.html",
+  "age_yr": 0.031,
+  "age_src": "https://mdpi.com/2079-7737/14/7/878",
+  "note": "Weight: MODEL ultimate wet weight 2.8 ug (search excerpt). Age: longest reported mean lifespan 273 h, not an individual record.",
+  "aliases": [
+   "rotifer"
+  ]
+ },
+ {
+  "name": "Tardigrade",
+  "sci": "Milnesium tardigradum",
+  "class": "Eutardigrada",
+  "order": "Apochela",
+  "weight_g": null,
+  "weight_src": null,
+  "age_yr": 0.16,
+  "age_src": "https://bioone.org/journals/zoological-science/volume-20/issue-1/zsj.20.49/Life-History-of-Milnesium-tardigradum-Doy%C3%A8re-Tardigrada-under-a-Rearing/10.2108/zsj.20.49.full",
+  "note": "Age: longest-lived reared animal 58 d. Only an unsourced model \"estimate\" for weight, so null.",
+  "aliases": [
+   "tardigrade",
+   "water bear"
+  ]
+ },
+ {
+  "name": "Planarian",
+  "sci": "Schmidtea mediterranea",
+  "class": "Rhabditophora",
+  "order": "Tricladida",
+  "weight_g": null,
+  "weight_src": null,
+  "age_yr": null,
+  "age_src": null,
+  "note": "No typical wet weight or documented lifespan found.",
+  "aliases": [
+   "planarian",
+   "flatworm"
+  ]
+ },
+ {
+  "name": "Lugworm",
+  "sci": "Arenicola marina",
+  "class": "Polychaeta",
+  "order": "Capitellida",
+  "weight_g": 4,
+  "weight_src": "https://www.marlin.ac.uk/species/detail/1402",
+  "age_yr": 6,
+  "age_src": "https://www.marlin.ac.uk/species/detail/1402",
+  "note": "Weight: average wet weight 4 g of spawning females. Age: at least 6 yr in aquaria.",
+  "aliases": [
+   "lugworm"
+  ]
+ }
+]

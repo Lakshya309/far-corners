@@ -1,0 +1,140 @@
+[
+ {
+  "sci": "Aurelia aurita",
+  "weight_g": 282,
+  "weight_src": "https://dergipark.org.tr/en/download/article-file/836380",
+  "weight_note": "Calculated, Black Sea (Sinop) Ww=0.1207 L^2.5887 (g, disc diameter cm) at 20 cm, a size I assumed (not from the source): 282 g. Sampled 1.5-26 cm; sample mean 8.3 cm, 43 g."
+ },
+ {
+  "sci": "Cyanea capillata",
+  "weight_g": 139,
+  "weight_src": "https://archive.org/download/biostor-10261/biostor-10261_djvu.txt",
+  "weight_note": "Calculated (Brewer, Niantic River): log10 W(g)=3.34 log10 D(mm)-4.85 at D=124 mm (paper's mean for early-reproducing, largest 10% medusae): 139 g. Fitted on 42-215 mm; local population may be near C. lamarckii. Northern animals are far larger and heavier."
+ },
+ {
+  "sci": "Mesocentrotus franciscanus",
+  "weight_g": null,
+  "weight_src": null,
+  "weight_note": "Not filled: the Oregon DFW 1996 Fig. 7 fit gives 663 g at 100 mm, implausibly heavy for that shell volume."
+ },
+ {
+  "sci": "Strongylocentrotus purpuratus",
+  "weight_g": 30,
+  "weight_src": "https://archive.org/download/biostor-8426/biostor-8426_djvu.txt",
+  "weight_note": "Experimental animals 3.0-5.0 cm test diameter weighed 25-35 g; midpoint."
+ },
+ {
+  "sci": "Haliotis rufescens",
+  "weight_g": 857,
+  "weight_src": "https://www.globalseafood.org/advocate/red-abalone-morphology/",
+  "weight_note": "Calculated: total weight=0.0002*SL^2.947 at SL=178 (7 in legal size): 857 g. Page states no units (mm and g assumed) and the farmed-animal fit is extrapolated."
+ },
+ {
+  "sci": "Acanthaster planci",
+  "weight_g": 1348,
+  "weight_src": "https://researchonline.jcu.edu.au/24112/2/02whole.pdf",
+  "weight_note": "Calculated (Davies Reef, 24-45 cm): ln W(g)=2.495 ln D(mm)-7.025, at D=300 mm: exp(7.21) = 1348 g. Culled populations elsewhere average about 300-340 g."
+ },
+ {
+  "sci": "Pecten maximus",
+  "weight_g": 127,
+  "weight_src": "https://assets.publishing.service.gov.uk/media/682da6a8e9440506ee9538d1/SCE_assessment_report_2024_annexe.pdf",
+  "weight_note": "Calculated: live weight=1.55e-3*L^2.45609 (IFREMER) at round length 100 mm (UK landing size): 127 g. Units (mm, g) not stated, assumed."
+ },
+ {
+  "sci": "Patella vulgata",
+  "weight_g": 4.3,
+  "weight_src": "https://www.americanoceans.org/species/common-limpet/",
+  "weight_note": "Page states 0.2-8.4 g; midpoint. Uncited general website. An Encyclopedia of Life search excerpt gave 28.2 g wet, without a shell size."
+ },
+ {
+  "sci": "Dendraster excentricus",
+  "weight_g": 23.22,
+  "weight_src": "https://www.researchgate.net/publication/298422361_Gonad_index_and_larval_development_of_the_sand_dollar_Dendraster_excentricus_Echinodermata_Echinoidea_in_Baja_California_Mexico",
+  "weight_note": "Adults collected monthly in Baja California averaged 23.22 +/- 6.90 g wet (search excerpt)."
+ },
+ {
+  "sci": "Limax maximus",
+  "weight_g": 6.56,
+  "weight_src": "https://onlinelibrary.wiley.com/doi/10.1111/j.1744-7410.2011.00255.x",
+  "weight_note": "Mean body mass 6.56 g (SE 0.79), 30 adults, Valdivia, Chile (search excerpt)."
+ },
+ {
+  "sci": "Actinia equina",
+  "weight_g": null,
+  "weight_src": null,
+  "weight_note": "No reliable typical wet weight found (only an unlabelled/dry 0.01-0.84 g range and an excerpt of unclear attribution)."
+ },
+ {
+  "sci": "Palaemon serratus",
+  "weight_g": 4.07,
+  "weight_src": "https://bim.ie/wp-content/uploads/2021/02/bimNo,8,The,Shrimp-Palaemon,serratus,P-Fishery,Analysis,of,the,Resource,in,2003-2007.pdf",
+  "weight_note": "Irish fishery report: individual weight 4.07 g at 50% retention on the 9 mm commercial grader (246 per kg); a market-size adult, not a population mean. 8 and 10 mm graders: 2.79 and 5.57 g."
+ },
+ {
+  "sci": "Daphnia magna",
+  "weight_g": 0.0033,
+  "weight_src": "https://academic.oup.com/conphys/article/12/1/coad108/7590394",
+  "weight_note": "Adults aged 20-23 d, mean wet mass 3.30 +/- 0.56 mg (search excerpt)."
+ },
+ {
+  "sci": "Semibalanus balanoides",
+  "weight_g": null,
+  "weight_src": null,
+  "weight_note": "No adult whole wet weight found."
+ },
+ {
+  "sci": "Scutigera coleoptrata",
+  "weight_g": null,
+  "weight_src": null,
+  "weight_note": "No body mass found (dimensions.com field blank)."
+ },
+ {
+  "sci": "Hogna carolinensis",
+  "weight_g": 0.3,
+  "weight_src": "https://en.wikipedia.org/wiki/Hogna_helluo",
+  "weight_note": "Proxy species: Tigrosa (Hogna) helluo. Wolf spider: adult females typically weigh more than 300 mg; lower bound used."
+ },
+ {
+  "sci": "Phidippus audax",
+  "weight_g": null,
+  "weight_src": null,
+  "weight_note": "No adult weight found. Only lab-trial week-11 means (39-54 mg, mixed instars) and one 326 mg female anecdote."
+ },
+ {
+  "sci": "Gaius villosus",
+  "weight_g": null,
+  "weight_src": null,
+  "weight_note": "No body mass found."
+ },
+ {
+  "sci": "Bathynomus giganteus",
+  "weight_g": null,
+  "weight_src": null,
+  "weight_note": "No typical weight found. The 1.7 kg often quoted is a maximum; the Yucatan length-weight equation is printed garbled.",
+  "age_yr": 7.7,
+  "age_src": "https://en.wikipedia.org/wiki/Giant_isopod",
+  "age_note": "Estimated longevity 7.7 yr females, 6 yr males; an estimate, not an observed oldest animal."
+ },
+ {
+  "sci": "Artemia salina",
+  "weight_g": 0.002,
+  "weight_src": "https://swfsc-publications.fisheries.noaa.gov/publications/CR/1972/7230.pdf",
+  "weight_note": "Genus-level Artemia figures. 500 adults per g wet weight = 2 mg each (search excerpt). Other culture studies give 1.6-7.4 mg.",
+  "age_yr": 0.5,
+  "age_src": "https://www.tankarium.com/brine-shrimp/",
+  "age_note": "'Up to six months', uncited pet-care page. FAO says only 'several months'."
+ },
+ {
+  "sci": "Milnesium tardigradum",
+  "weight_g": 4.9e-06,
+  "weight_src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5328964/table/T1/",
+  "weight_note": "Proxy species: Ramazzottius (R.) oberhaeuseri, limno-terrestrial eutardigrade, 4.7 +/- 1.0 nl; x1.04 g/mL = 4.9e-6 g. Table range 0.9-4.7 nl."
+ },
+ {
+  "sci": "Scolopendra gigantea",
+  "weight_g": 2.75,
+  "weight_src": "https://dimensions.com/element/vietnamese-centipede-scolopendra-subspinipes",
+  "weight_note": "Proxy species: Scolopendra subspinipes. Page gives 2.5-3 g; midpoint."
+ }
+]

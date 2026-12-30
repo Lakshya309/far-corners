@@ -1,0 +1,534 @@
+[
+ {
+  "name": "Goliath birdeater",
+  "sci": "Theraphosa blondi",
+  "class": "Arachnida",
+  "order": "Araneae",
+  "weight_g": 175,
+  "weight_src": "https://en.wikipedia.org/wiki/Goliath_birdeater",
+  "age_yr": 25,
+  "age_src": "https://en.wikipedia.org/wiki/Goliath_birdeater",
+  "note": "Weight is a maximum (up to 175 g). Age: female average lifespan 15-25 years, upper end used.",
+  "aliases": [
+   "goliath",
+   "goliath tarantula",
+   "bird eating spider",
+   "birdeater"
+  ]
+ },
+ {
+  "name": "Mexican redknee tarantula",
+  "sci": "Brachypelma hamorii",
+  "class": "Arachnida",
+  "order": "Araneae",
+  "weight_g": 15.5,
+  "weight_src": "https://www.theanimalfacts.com/insects-spiders/mexican-red-knee-tarantula",
+  "age_yr": 30,
+  "age_src": "https://en.wikipedia.org/wiki/Brachypelma_hamorii",
+  "note": "Weight 15-16 g (sex not stated; source says B. smithi), midpoint. Females up to 30 years.",
+  "aliases": [
+   "tarantula",
+   "redknee tarantula",
+   "red knee tarantula"
+  ]
+ },
+ {
+  "name": "Australian trapdoor spider",
+  "sci": "Gaius villosus",
+  "class": "Arachnida",
+  "order": "Araneae",
+  "weight_g": null,
+  "weight_src": null,
+  "age_yr": 43,
+  "age_src": "https://en.wikipedia.org/wiki/Gaius_villosus",
+  "note": "Wild female 'Number 16', about 43 years at death. No body mass found.",
+  "aliases": [
+   "trapdoor spider"
+  ]
+ },
+ {
+  "name": "Southern black widow",
+  "sci": "Latrodectus mactans",
+  "class": "Arachnida",
+  "order": "Araneae",
+  "weight_g": 1,
+  "weight_src": "https://animaldiversity.org/accounts/Latrodectus_mactans/",
+  "age_yr": 4,
+  "age_src": "https://animaldiversity.org/accounts/Latrodectus_mactans/",
+  "note": "ADW average mass 1 g. Age: widow spiders (generic) at least 4 years in captivity; 3 years in wild.",
+  "aliases": [
+   "black widow",
+   "widow spider"
+  ]
+ },
+ {
+  "name": "Common house spider",
+  "sci": "Parasteatoda tepidariorum",
+  "class": "Arachnida",
+  "order": "Araneae",
+  "weight_g": 0.0377,
+  "weight_src": "https://en.wikipedia.org/wiki/Parasteatoda_tepidariorum",
+  "age_yr": 1,
+  "age_src": "https://en.wikipedia.org/wiki/Parasteatoda_tepidariorum",
+  "note": "Female average 37.7 mg. Lives 'more than a year after reaching maturity', so 1 year is a lower bound.",
+  "aliases": [
+   "house spider"
+  ]
+ },
+ {
+  "name": "European garden spider",
+  "sci": "Araneus diadematus",
+  "class": "Arachnida",
+  "order": "Araneae",
+  "weight_g": 0.144,
+  "weight_src": "https://groups.csail.mit.edu/mac/projects/psyche/80/80-023.html",
+  "age_yr": 2,
+  "age_src": "https://www.buglife.org.uk/bugs-and-habitats/garden-cross-spider",
+  "note": "Weight 144.1 mg, a single female example (1973 paper figure). About 2-year life cycle (search excerpt).",
+  "aliases": [
+   "garden spider",
+   "cross spider",
+   "orb weaver",
+   "spider"
+  ]
+ },
+ {
+  "name": "Giant huntsman spider",
+  "sci": "Heteropoda maxima",
+  "class": "Arachnida",
+  "order": "Araneae",
+  "weight_g": null,
+  "weight_src": null,
+  "age_yr": 2,
+  "age_src": "https://sciencetrends.com/giant-huntsman-spider",
+  "note": "Some specimens up to 2 years (search excerpt; page now 404). No body mass found.",
+  "aliases": [
+   "huntsman",
+   "huntsman spider"
+  ]
+ },
+ {
+  "name": "Bold jumping spider",
+  "sci": "Phidippus audax",
+  "class": "Arachnida",
+  "order": "Araneae",
+  "weight_g": null,
+  "weight_src": null,
+  "age_yr": 3,
+  "age_src": "https://www.dimensions.com/element/bold-jumping-spider-phidippus-audax",
+  "note": "Common lifespan 1-3 years, upper end. No body mass found.",
+  "aliases": [
+   "jumping spider"
+  ]
+ },
+ {
+  "name": "Golden silk orb-weaver",
+  "sci": "Trichonephila clavipes",
+  "class": "Arachnida",
+  "order": "Araneae",
+  "weight_g": 4,
+  "weight_src": "https://animaldiversity.org/accounts/Nephila_clavipes/",
+  "age_yr": 1,
+  "age_src": "https://www.americanarachnology.org/journal-joa/joa-all-volumes/detail/article/download/arac-52-01-15.pdf/?no_cache=1",
+  "note": "Adult female 4 g (ADW). Lifespan about 1 year in North America, probably longer in tropics.",
+  "aliases": [
+   "golden orb weaver",
+   "golden silk spider",
+   "banana spider"
+  ]
+ },
+ {
+  "name": "Carolina wolf spider",
+  "sci": "Hogna carolinensis",
+  "class": "Arachnida",
+  "order": "Araneae",
+  "weight_g": null,
+  "weight_src": null,
+  "age_yr": 2,
+  "age_src": "https://www.desertmuseum.org/books/nhsd_wolf_spider.php",
+  "note": "Female wolf spider (generic) up to 2 years (search excerpt). No body mass found.",
+  "aliases": [
+   "wolf spider"
+  ]
+ },
+ {
+  "name": "Emperor scorpion",
+  "sci": "Pandinus imperator",
+  "class": "Arachnida",
+  "order": "Scorpiones",
+  "weight_g": 30,
+  "weight_src": "https://en.wikipedia.org/wiki/Emperor_scorpion",
+  "age_yr": 8,
+  "age_src": "https://en.wikipedia.org/wiki/Emperor_scorpion",
+  "note": "Average 30 g; up to 8 years in captivity.",
+  "aliases": [
+   "scorpion"
+  ]
+ },
+ {
+  "name": "Castor bean tick",
+  "sci": "Ixodes ricinus",
+  "class": "Arachnida",
+  "order": "Ixodida",
+  "weight_g": 0.00138,
+  "weight_src": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8227263/",
+  "age_yr": 6,
+  "age_src": "https://en.wikipedia.org/wiki/Ixodes_ricinus",
+  "note": "Questing (unfed) female fresh mass 1.38 mg (search excerpt). Life cycle 2-3 years, up to 6 in extreme cases.",
+  "aliases": [
+   "tick",
+   "sheep tick"
+  ]
+ },
+ {
+  "name": "European house dust mite",
+  "sci": "Dermatophagoides pteronyssinus",
+  "class": "Arachnida",
+  "order": "Sarcoptiformes",
+  "weight_g": 5.7e-06,
+  "weight_src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5477759/table/Tab2",
+  "age_yr": 0.19,
+  "age_src": "https://en.wikipedia.org/wiki/Dermatophagoides_pteronyssinus",
+  "note": "Fresh mass 5.74 ug (search excerpt; species and stage not confirmed). Age: females live on average 70 days (average adult, not maximum; excludes development).",
+  "aliases": [
+   "dust mite",
+   "mite",
+   "house dust mite"
+  ]
+ },
+ {
+  "name": "Common harvestman",
+  "sci": "Phalangium opilio",
+  "class": "Arachnida",
+  "order": "Opiliones",
+  "weight_g": null,
+  "weight_src": null,
+  "age_yr": 1,
+  "age_src": "https://www.dimensions.com/element/european-harvestman-phalangium-opilio",
+  "note": "Common lifespan about 1 year (popular source). No body mass found.",
+  "aliases": [
+   "harvestman",
+   "daddy longlegs",
+   "daddy long legs"
+  ]
+ },
+ {
+  "name": "Amazonian giant centipede",
+  "sci": "Scolopendra gigantea",
+  "class": "Chilopoda",
+  "order": "Scolopendromorpha",
+  "weight_g": null,
+  "weight_src": null,
+  "age_yr": 15,
+  "age_src": "https://www.dimensions.com/element/amazonian-giant-centipede-scolopendra-gigantea",
+  "note": "No reliable body mass (popular sites say up to 400 g, implausible for its dimensions; not used). Lifespan 8-15 years, upper end; ADW gives about 10.",
+  "aliases": [
+   "giant centipede",
+   "centipede"
+  ]
+ },
+ {
+  "name": "House centipede",
+  "sci": "Scutigera coleoptrata",
+  "class": "Chilopoda",
+  "order": "Scutigeromorpha",
+  "weight_g": null,
+  "weight_src": null,
+  "age_yr": 7,
+  "age_src": "https://en.wikipedia.org/wiki/Scutigera_coleoptrata",
+  "note": "Lives 3-7 years. No body mass found.",
+  "aliases": []
+ },
+ {
+  "name": "Giant African millipede",
+  "sci": "Archispirostreptus gigas",
+  "class": "Diplopoda",
+  "order": "Spirostreptida",
+  "weight_g": 227,
+  "weight_src": "https://dimensions.com/element/giant-african-millipede-archispirostreptus-gigas",
+  "age_yr": 10,
+  "age_src": "https://beardsleyzoo.org/animals/african-giant-millipede/",
+  "note": "Weight 181-272 g, midpoint. Up to about 10 years in human care (search excerpt).",
+  "aliases": [
+   "millipede",
+   "giant millipede"
+  ]
+ },
+ {
+  "name": "Common pill woodlouse",
+  "sci": "Armadillidium vulgare",
+  "class": "Malacostraca",
+  "order": "Isopoda",
+  "weight_g": 0.088,
+  "weight_src": "https://biokids.umich.edu/critters/Armadillidium_vulgare",
+  "age_yr": 5,
+  "age_src": "https://edis.ifas.ufl.edu/publication/IN1099/pdf",
+  "note": "Mass range 0.060-0.116 g, midpoint (stage not stated). Adults live 2-5 years (search excerpt).",
+  "aliases": [
+   "woodlouse",
+   "pill bug",
+   "pillbug",
+   "roly poly"
+  ]
+ },
+ {
+  "name": "American lobster",
+  "sci": "Homarus americanus",
+  "class": "Malacostraca",
+  "order": "Decapoda",
+  "weight_g": 2250,
+  "weight_src": "https://www.torontozoo.com/animals/American%20lobster",
+  "age_yr": 100,
+  "age_src": "https://genomics.senescence.info/species/entry.php?species=Homarus_americanus",
+  "note": "Adults commonly 0.5-4 kg, midpoint (search excerpt); record 44 lb. AnAge 100 years (wild), an estimate.",
+  "aliases": [
+   "lobster",
+   "maine lobster"
+  ]
+ },
+ {
+  "name": "European lobster",
+  "sci": "Homarus gammarus",
+  "class": "Malacostraca",
+  "order": "Decapoda",
+  "weight_g": 1500,
+  "weight_src": "https://www.mcsuk.org/ocean-learning/wildlife-a-z/common-european-lobster/",
+  "age_yr": 72,
+  "age_src": "https://www.scielo.br/j/nau/a/Cf6qbGDR4hJ9TgXMTjCwgvt/?lang=en",
+  "note": "Typical 1-2 kg, midpoint (search excerpt). Lipofuscin estimate 72+/-9 years, female.",
+  "aliases": []
+ },
+ {
+  "name": "Coconut crab",
+  "sci": "Birgus latro",
+  "class": "Malacostraca",
+  "order": "Decapoda",
+  "weight_g": 2500,
+  "weight_src": "https://a-z-animals.com/blog/the-worlds-largest-land-arthropod-isnt-an-insect-or-a-spider-its-a-9-pound-tree-climbing-crab/",
+  "age_yr": 70,
+  "age_src": "https://www.scielo.br/j/nau/a/Cf6qbGDR4hJ9TgXMTjCwgvt/?lang=en",
+  "note": "Typical 2.5 kg (popular source; max 4.1 kg). Growth-model estimate 70 years (compilation text says 70-100).",
+  "aliases": [
+   "robber crab"
+  ]
+ },
+ {
+  "name": "Japanese spider crab",
+  "sci": "Macrocheira kaempferi",
+  "class": "Malacostraca",
+  "order": "Decapoda",
+  "weight_g": 18000,
+  "weight_src": "https://animaldiversity.org/accounts/Macrocheira_kaempferi/",
+  "age_yr": 100,
+  "age_src": "https://animaldiversity.org/accounts/Macrocheira_kaempferi/",
+  "note": "ADW range 16-20 kg, midpoint (looks like large adults). 100 years, unverified estimate.",
+  "aliases": [
+   "spider crab"
+  ]
+ },
+ {
+  "name": "Red king crab",
+  "sci": "Paralithodes camtschaticus",
+  "class": "Malacostraca",
+  "order": "Decapoda",
+  "weight_g": 2900,
+  "weight_src": "https://en.wikipedia.org/wiki/Red_king_crab",
+  "age_yr": 30,
+  "age_src": "https://www.adfg.alaska.gov/static/education/wns/alaska_king_crabs.pdf",
+  "note": "Average landed Bering Sea male 2.9 kg. Record-size crabs estimated 20-30 years.",
+  "aliases": [
+   "king crab"
+  ]
+ },
+ {
+  "name": "Atlantic blue crab",
+  "sci": "Callinectes sapidus",
+  "class": "Malacostraca",
+  "order": "Decapoda",
+  "weight_g": 151,
+  "weight_src": "https://www.fisheries.noaa.gov/species/blue-crab",
+  "age_yr": 4,
+  "age_src": "https://animaldiversity.org/accounts/Callinectes_sapidus/",
+  "note": "Usually about 1/3 lb. Lifespan range 1-4 years.",
+  "aliases": [
+   "blue crab"
+  ]
+ },
+ {
+  "name": "European green crab",
+  "sci": "Carcinus maenas",
+  "class": "Malacostraca",
+  "order": "Decapoda",
+  "weight_g": 80,
+  "weight_src": "https://www.mcsuk.org/ocean-learning/wildlife-a-z/common-european-shore-crab/",
+  "age_yr": 6,
+  "age_src": "https://www.mcsuk.org/ocean-learning/wildlife-a-z/common-european-shore-crab/",
+  "note": "75-85 g, midpoint (search excerpt). Averaging 3-6 years, upper end (search excerpt).",
+  "aliases": [
+   "green crab",
+   "shore crab"
+  ]
+ },
+ {
+  "name": "Caribbean hermit crab",
+  "sci": "Coenobita clypeatus",
+  "class": "Malacostraca",
+  "order": "Decapoda",
+  "weight_g": 30,
+  "weight_src": "https://sites.itservices.cas.unt.edu/~burggren/PDFs/1979/21_McMahon_Burggren_JEB_Respiration%20and%20adaptation-1979.pdf",
+  "age_yr": 42,
+  "age_src": "https://www.scielo.br/j/nau/a/Cf6qbGDR4hJ9TgXMTjCwgvt/?lang=en",
+  "note": "Adults 20-40 g without shell, midpoint (search excerpt). 42-year-old captive pet (news-based record).",
+  "aliases": [
+   "hermit crab"
+  ]
+ },
+ {
+  "name": "Edible crab",
+  "sci": "Cancer pagurus",
+  "class": "Malacostraca",
+  "order": "Decapoda",
+  "weight_g": 2000,
+  "weight_src": "https://www.mcsuk.org/ocean-learning/wildlife-a-z/brown-crab/",
+  "age_yr": 100,
+  "age_src": "https://en.wikipedia.org/wiki/Cancer_pagurus",
+  "note": "Typical 1-3 kg, midpoint (search excerpt). Typically 25-30 years, exceptional individuals may reach 100 (weakly supported).",
+  "aliases": [
+   "crab",
+   "brown crab"
+  ]
+ },
+ {
+  "name": "Common prawn",
+  "sci": "Palaemon serratus",
+  "class": "Malacostraca",
+  "order": "Decapoda",
+  "weight_g": null,
+  "weight_src": null,
+  "age_yr": 5,
+  "age_src": "https://marlin.ac.uk/biotic/browse.php?sp=6127",
+  "note": "Life span 3-5 years (search excerpt). No body mass found.",
+  "aliases": [
+   "prawn",
+   "shrimp"
+  ]
+ },
+ {
+  "name": "Signal crayfish",
+  "sci": "Pacifastacus leniusculus",
+  "class": "Malacostraca",
+  "order": "Decapoda",
+  "weight_g": 50,
+  "weight_src": "https://environnement.public.lu/dam-assets/documents/natur/biodiversite/especes_invasives/fiches-identification/Ecrevisse-signal-FR.pdf",
+  "age_yr": 16.7,
+  "age_src": "https://www.scielo.br/j/nau/a/Cf6qbGDR4hJ9TgXMTjCwgvt/?lang=en",
+  "note": "Average 50 g, up to 200 g (search excerpt). Lipofuscin estimate 16.7 years; FWS says up to 20 possible.",
+  "aliases": [
+   "crayfish",
+   "crawfish",
+   "crawdad"
+  ]
+ },
+ {
+  "name": "Antarctic krill",
+  "sci": "Euphausia superba",
+  "class": "Malacostraca",
+  "order": "Euphausiacea",
+  "weight_g": 2,
+  "weight_src": "https://animaldiversity.org/accounts/Euphausia_superba/",
+  "age_yr": 10,
+  "age_src": "https://www.antarctica.gov.au/about/animals/krill/",
+  "note": "ADW average 2 g (AAD: over 1 g). AAD: lives 5-10 years.",
+  "aliases": [
+   "krill"
+  ]
+ },
+ {
+  "name": "Water flea",
+  "sci": "Daphnia magna",
+  "class": "Branchiopoda",
+  "order": "Anomopoda",
+  "weight_g": null,
+  "weight_src": null,
+  "age_yr": 0.25,
+  "age_src": "https://en.wikipedia.org/wiki/Daphnia_magna",
+  "note": "Over 3 months in lab at 20 C. No adult wet mass found.",
+  "aliases": [
+   "daphnia",
+   "water flea"
+  ]
+ },
+ {
+  "name": "Acorn barnacle",
+  "sci": "Semibalanus balanoides",
+  "class": "Thecostraca",
+  "order": "Balanomorpha",
+  "weight_g": null,
+  "weight_src": null,
+  "age_yr": 10,
+  "age_src": "https://www.marlin.ac.uk/species/detail/1376",
+  "note": "MarLIN life span 5-10 years. No reliable body mass.",
+  "aliases": [
+   "barnacle"
+  ]
+ },
+ {
+  "name": "Brine shrimp",
+  "sci": "Artemia salina",
+  "class": "Branchiopoda",
+  "order": "Anostraca",
+  "weight_g": null,
+  "weight_src": null,
+  "age_yr": null,
+  "age_src": null,
+  "note": "Sources say only 'several months'; no number, no adult wet mass.",
+  "aliases": [
+   "sea monkey",
+   "sea monkeys",
+   "artemia"
+  ]
+ },
+ {
+  "name": "Atlantic horseshoe crab",
+  "sci": "Limulus polyphemus",
+  "class": "Merostomata",
+  "order": "Xiphosura",
+  "weight_g": 2320,
+  "weight_src": "https://fisherybulletin.nmfs.noaa.gov/sites/default/files/graham.pdf",
+  "age_yr": 40,
+  "age_src": "https://www.nationalgeographic.com/animals/invertebrates/facts/atlantic-horseshoe-crab",
+  "note": "Female 2.32 kg, a Delaware landings conversion factor (search excerpt). 20-40 years in wild; other sources say about 20.",
+  "aliases": [
+   "horseshoe crab"
+  ]
+ },
+ {
+  "name": "Giant isopod",
+  "sci": "Bathynomus giganteus",
+  "class": "Malacostraca",
+  "order": "Isopoda",
+  "weight_g": null,
+  "weight_src": null,
+  "age_yr": null,
+  "age_src": null,
+  "note": "No body mass or lifespan found for this species.",
+  "aliases": [
+   "isopod",
+   "deep sea isopod"
+  ]
+ },
+ {
+  "name": "Peacock mantis shrimp",
+  "sci": "Odontodactylus scyllarus",
+  "class": "Malacostraca",
+  "order": "Stomatopoda",
+  "weight_g": 51,
+  "weight_src": "https://dimensions.com/element/peacock-mantis-shrimp-odontodactylus-scyllarus",
+  "age_yr": 20,
+  "age_src": "https://www.cousteau.org/species/peacock-mantis-shrimp/",
+  "note": "12-90 g, midpoint (search excerpt). Up to 20 years in captivity; ADW says 4-6.",
+  "aliases": [
+   "mantis shrimp"
+  ]
+ }
+]

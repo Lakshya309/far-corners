@@ -1,0 +1,53 @@
+[
+ {
+  "sci": "Cancer pagurus",
+  "age_yr": 30,
+  "note_add": "Age here is the well-supported 25-30 years; a claimed 100 is not."
+ },
+ {
+  "sci": "Archispirostreptus gigas",
+  "weight_g": null,
+  "note_add": "Published 181-272 g is about twice what its body volume allows."
+ },
+ {
+  "sci": "Strongylocentrotus purpuratus",
+  "weight_g": 30,
+  "weight_src": "https://archive.org/download/biostor-8426/biostor-8426.pdf",
+  "note_add": "Weight replaced: animals 3-5 cm across weighed 25-35 g."
+ },
+ {
+  "sci": "Calliphora vomitoria",
+  "age_yr": null,
+  "note_add": "Age dropped: it was a sum of typical stages, not a longest life."
+ },
+ {
+  "sci": "Mesocentrotus franciscanus",
+  "weight_g": null,
+  "note_add": "Left without a weight: the fitted 663 g at 100 mm is about double what the shell volume allows."
+ },
+ {
+  "sci": "Phidippus audax",
+  "weight_g": null,
+  "note_add": "Left without a weight: the lab mean includes young spiders."
+ },
+ {
+  "sci": "Scolopendra gigantea",
+  "weight_g": null,
+  "note_add": "Left without a weight: the only figure is for a smaller relative."
+ },
+ {
+  "sci": "Hogna carolinensis",
+  "weight_g": null,
+  "note_add": "Left without a weight: the only figure is a lower bound for a different wolf spider."
+ },
+ {
+  "sci": "Cyanea capillata",
+  "weight_g": null,
+  "note_add": "Left without a weight: the study animals were small and may be another species."
+ },
+ {
+  "sci": "Patella vulgata",
+  "weight_g": null,
+  "note_add": "Left without a weight: sources disagree by a factor of six."
+ }
+]

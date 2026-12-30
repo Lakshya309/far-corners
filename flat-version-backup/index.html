@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Far Corners: a daily animal puzzle</title>
+<meta name="description" content="Name five animals and fence the most land. The stranger the animals you know, the bigger your field. A new chart every day.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0a2530">
+<meta property="og:title" content="Far Corners">
+<meta property="og:description" content="Name five animals. Fence the most land. A new chart every day.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-512.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main id="home">
+  <section class="hero">
+    <div id="scene" aria-hidden="true"><i class="sun"></i></div>
+    <div class="pitch">
+      <h1>Far<br>Corners</h1>
+      <p>Name five animals.<br>Fence the most land.</p>
+    </div>
+    <div class="today">
+      <p id="todayline"></p>
+      <button id="play" class="go" type="button">Play today’s chart</button>
+    </div>
+  </section>
+
+  <section class="how">
+    <div id="demo" role="img" aria-label="A demonstration: five animals land on a chart and a fence stretches around them"></div>
+    <div class="steps">
+      <h2>The odd ones out win</h2>
+      <p id="demoline" aria-hidden="true"></p>
+      <p>Every animal has a place on the chart, set by its weight and its age. Name one and it lands there. A fence runs around your five, and the land inside is your score.</p>
+      <p>Dogs, cats and lions all live near the middle. Go looking for the tiny thing that lives a century.</p>
+    </div>
+  </section>
+
+  <section class="week">
+    <h2>A new chart each day</h2>
+    <ul id="charts"></ul>
+    <dl id="stats"></dl>
+  </section>
+  <footer>
+    <p>Weights and ages come from <a href="https://genomics.senescence.info/species/">AnAge</a>, part of the Human Ageing Genomic Resources, used under CC BY 3.0. Insects, sea creatures and other animals without backbones have <a href="sources.html">a source for each figure</a>. Ages are the oldest known, counted from birth or hatching, and some are scientific estimates.</p>
+  </footer>
+</main>
+
+<main id="game" hidden>
+  <header>
+    <button id="back" class="icon" type="button" aria-label="Back to home"><svg viewBox="0 0 24 24" width="24" height="24"><path d="M15 4l-8 8 8 8" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    <div class="what"><h2 id="deckname"></h2><p id="deckaxes"></p></div>
+    <output id="score" aria-label="Score, percent of the best possible fence">0</output>
+  </header>
+  <p id="message" aria-live="polite"></p>
+  <ol id="slots" aria-hidden="true"></ol>
+  <div id="stage"></div>
+  <div class="controls">
+    <div id="matches"></div>
+    <form id="form" autocomplete="off">
+      <label for="guess" class="hidden">Name an animal</label>
+      <input id="guess" type="text" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="done" maxlength="60">
+      <button class="go">Place it</button>
+    </form>
+  </div>
+  <section id="end" hidden>
+    <h2 id="verdict"></h2>
+    <div id="picked"></div>
+    <div class="row"><button id="share" class="go" type="button">Share picture</button><button id="copy" class="quiet" type="button">Copy as text</button></div>
+    <textarea id="copybox" readonly hidden aria-label="Your result, ready to copy"></textarea>
+    <p id="next"></p>
+    <h3>The best five</h3>
+    <ul id="best"></ul>
+  </section>
+</main>
+
+<script src="game-data.js"></script>
+<script src="art.js"></script>
+<script src="art-small.js"></script>
+<script src="core.js"></script>
+<script src="chart.js"></script>
+<script src="scene.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
